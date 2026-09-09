@@ -6,10 +6,17 @@
     <atom:link href="https://thediveo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Background information on TheDiveO's Open Source works.</description>
     <item>
+      <title>Security Theater (_n_+1)</title>
+      <link>https://thediveo.github.io/#/art/security-theater-1</link>
+      <description>but but but we know its now zupah zeckure and we know it will be great.</description>
+      <pubDate>Wed, 09 Sep 2026 16:37:21 +0000</pubDate>
+      <guid>https://thediveo.github.io/#/art/security-theater-1</guid>
+    </item>
+    <item>
       <title>Every Container Engine</title>
       <link>https://thediveo.github.io/#/art/lxkns-all-engines</link>
       <description>lxkns and turtlefinder now include workload-less container engines in their discoveries.</description>
-      <pubDate>Thu, 13 Aug 2026 19:06:37 +0000</pubDate>
+      <pubDate>Thu, 13 Aug 2026 19:43:16 +0000</pubDate>
       <guid>https://thediveo.github.io/#/art/lxkns-all-engines</guid>
     </item>
     <item>

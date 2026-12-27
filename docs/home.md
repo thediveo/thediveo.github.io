@@ -7,6 +7,8 @@
 <div class="posts">
 
 
+- [Ghostwire&#39;s iX UI](/art/gw-ixified) – _migrating from Material Design to Siemens Industrial Experience (iX)_ <span class="postdate">2026-12-27</span>
+- [Ghostwire&#39;s NIC Alias Handling Fixed](/art/gw-alias) – _finally paying an old technical debt._ <span class="postdate">2026-12-27</span>
 - [NICknames](/art/nicknames) – _NIC names galore!_ <span class="postdate">2026-12-27</span>
 - [Security Theater (_n_+1)](/art/security-theater-1) – _but but but we know its now zupah zeckure and we know it will be great._ <span class="postdate">2026-12-27</span>
 - [Every Container Engine](/art/lxkns-all-engines) – _lxkns and turtlefinder now include workload-less container engines in their discoveries._ <span class="postdate">2026-08-13</span>

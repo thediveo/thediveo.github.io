@@ -6,10 +6,17 @@
     <atom:link href="https://thediveo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Background information on TheDiveO's Open Source works.</description>
     <item>
+      <title>NICknames</title>
+      <link>https://thediveo.github.io/#/art/nicknames</link>
+      <description>NIC names galore!</description>
+      <pubDate>Sun, 27 Dec 2026 17:01:00 +0000</pubDate>
+      <guid>https://thediveo.github.io/#/art/nicknames</guid>
+    </item>
+    <item>
       <title>Security Theater (_n_+1)</title>
       <link>https://thediveo.github.io/#/art/security-theater-1</link>
       <description>but but but we know its now zupah zeckure and we know it will be great.</description>
-      <pubDate>Wed, 09 Sep 2026 16:37:21 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 16:59:12 +0000</pubDate>
       <guid>https://thediveo.github.io/#/art/security-theater-1</guid>
     </item>
     <item>

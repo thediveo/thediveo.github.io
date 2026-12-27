@@ -6,10 +6,24 @@
     <atom:link href="https://thediveo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Background information on TheDiveO's Open Source works.</description>
     <item>
+      <title>Ghostwire's iX UI</title>
+      <link>https://thediveo.github.io/#/art/gw-ixified</link>
+      <description>migrating from Material Design to Siemens Industrial Experience (iX)</description>
+      <pubDate>Sun, 27 Dec 2026 21:19:11 +0000</pubDate>
+      <guid>https://thediveo.github.io/#/art/gw-ixified</guid>
+    </item>
+    <item>
+      <title>Ghostwire's NIC Alias Handling Fixed</title>
+      <link>https://thediveo.github.io/#/art/gw-alias</link>
+      <description>finally paying an old technical debt.</description>
+      <pubDate>Sun, 27 Dec 2026 21:19:08 +0000</pubDate>
+      <guid>https://thediveo.github.io/#/art/gw-alias</guid>
+    </item>
+    <item>
       <title>NICknames</title>
       <link>https://thediveo.github.io/#/art/nicknames</link>
       <description>NIC names galore!</description>
-      <pubDate>Sun, 27 Dec 2026 17:01:00 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 17:47:10 +0000</pubDate>
       <guid>https://thediveo.github.io/#/art/nicknames</guid>
     </item>
     <item>

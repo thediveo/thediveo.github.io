@@ -305,6 +305,14 @@
             tab-size: 4;
             -moz-tab-size: 4;
         }
+
+        .pagination-item--previous .pagination-item-title {
+            opacity: 1 !important;
+        }
+        .pagination-item--previous .pagination-item-label {
+            opacity: 0.6 !important;
+        }
+
     </style>
 </head>
 
@@ -314,7 +322,11 @@
         window.$docsify = {
             name: "TheDiveO",
             homepage: "home.md",
+            
             loadSidebar: true,
+            alias: {
+                '/.*/_sidebar.md': '/_sidebar.md',
+            },
 
             auto2top: true,
             maxLevel: 3,
@@ -350,6 +362,8 @@
             pagination: {
                 crossChapter: true,
                 crossChapterText: true,
+                previousText: "Newer",
+                nextText: "Older",
             },
 
             footnotes: {
@@ -366,6 +380,7 @@
                 namespace: "thediveo.site",
             },
         };
+
     </script>
     <script src="//cdn.jsdelivr.net/npm/docsify@5.0.0-rc.4/dist/docsify.min.js"></script>
     <script src="//cdn.jsdelivr.net/npm/docsify@5.0.0-rc.4/dist/plugins/search.min.js"></script>
@@ -373,7 +388,8 @@
     <script src="//cdn.jsdelivr.net/npm/docsify@5.0.0-rc.4/dist/plugins/zoom-image.min.js"></script>
     <script src="//cdn.jsdelivr.net/npm/@sy-records/docsify-footnotes@2/dist/index.min.js"></script>
     <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
-    <script src="//unpkg.com/docsify-pagination/dist/docsify-pagination.min.js"></script>
+    <!--script src="//unpkg.com/docsify-pagination/dist/docsify-pagination.min.js"></script-->
+    <script src="./docsify-pagination.patched.min.js"></script>
     <script src="//unpkg.com/docsify-plugin-flexible-alerts"></script>
 
     <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>

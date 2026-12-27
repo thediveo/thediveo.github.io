@@ -1,5 +1,7 @@
 <!-- markdownlint-disable-next-line first-line-h1 -->
 * Posts
+  * [Ghostwire&#39;s iX UI](/art/gw-ixified)
+  * [Ghostwire NIC Aliases](/art/gw-alias)
   * [NICknames](/art/nicknames)
   * [Security Theater (_n_+1)](/art/security-theater-1)
   * [Every Container Engine](/art/lxkns-all-engines)

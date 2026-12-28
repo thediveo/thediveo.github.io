@@ -71,5 +71,5 @@ Now, what does this kindergarten security theater remind me of...? Ah yes, ISPs
 Congratulation, **enshittification** is now hitting the Linux kernel fan full
 side on. I'm afraid, we've now reached Linux "_kernelgarten_". And no, we need
 no AI for this, just natural stupidy. It's not as if we have already a truckload
-of security shit, like CrapArmor, SELinux, and especially user namespaces with
+of security shit, like CrappArmor, SELinux, and especially user namespaces with
 layers over layers of fixes for the fixed fixes.

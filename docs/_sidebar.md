@@ -1,5 +1,6 @@
 <!-- markdownlint-disable-next-line first-line-h1 -->
 * Posts
+  * [systemd from DevContainer](/art/devcntr-dbus)
   * [Ghostwire&#39;s iX UI](/art/gw-ixified)
   * [Ghostwire NIC Aliases](/art/gw-alias)
   * [NICknames](/art/nicknames)

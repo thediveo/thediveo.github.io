@@ -6,10 +6,17 @@
     <atom:link href="https://thediveo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Background information on TheDiveO's Open Source works.</description>
     <item>
+      <title>Accessing the systemd API from DevContainers</title>
+      <link>https://thediveo.github.io/#/art/devcntr-dbus</link>
+      <description>more CrappArmor security theater.</description>
+      <pubDate>Mon, 28 Dec 2026 13:36:00 +0000</pubDate>
+      <guid>https://thediveo.github.io/#/art/devcntr-dbus</guid>
+    </item>
+    <item>
       <title>Ghostwire's iX UI</title>
       <link>https://thediveo.github.io/#/art/gw-ixified</link>
       <description>migrating from Material Design to Siemens Industrial Experience (iX)</description>
-      <pubDate>Sun, 27 Dec 2026 21:19:11 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 22:07:33 +0000</pubDate>
       <guid>https://thediveo.github.io/#/art/gw-ixified</guid>
     </item>
     <item>

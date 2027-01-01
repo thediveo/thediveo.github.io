@@ -44,7 +44,10 @@ Anyway, here's the correct devcontainer configuration for this use case.
 There is actually at least one difference between the systemd private endpoint
 and reaching systemd via the system dbus: unit client references only work via
 system dbus, not with the private systemd API endpoint. But this is a separate
-rabbit hole.
+rabbit hole. The reasoning might have been along the lines of "if you are
+passing the system bus into a devcontainer then someone might actually do
+something with it!" Seriously, it's already the _system_ bus, what do you
+expect?
 
 Considering that the private systemd endpoint is accessible without disabling
 CrappArmor, welcome to The Security Theater!

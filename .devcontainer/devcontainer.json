@@ -1,14 +1,9 @@
 {
     "name": "thediveo.github.io",
     "portsAttributes": {
-        "13300": {
+        "3300": {
             "label": "thediveo site",
             "onAutoForward": "notify",
-            "protocol": "http"
-        },
-        "13301": {
-            "label": "site live-reload push channel",
-            "onAutoForward": "silent",
             "protocol": "http"
         }
     },
@@ -19,9 +14,8 @@
 
     "features": {
         "ghcr.io/devcontainers/features/node:2": {},
-        "ghcr.io/thediveo/devcontainer-features/docsify:1": {
-            "port": "13300",
-            "livereload-port": "13301",
+        "ghcr.io/thediveo/devcontainer-features/docsify:2": {
+            "port": "3300",
             "docs-path": "./docs"
         },
         "ghcr.io/thediveo/devcontainer-features/lazygit:0": {} 
